@@ -59,3 +59,5 @@ checkStrength("PASSWORD!"); // "medium"
 checkStrength("PASSWORD!"); // "medium"
 checkStrength("S3cur3P@ssw0rd"); // "strong"
 checkStrength("C0d3&Fun!"); // "strong"
+
+// this is a test for git
